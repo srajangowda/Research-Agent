@@ -1,0 +1,27 @@
+# Research-Agent
+
+An AI-powered research agent built with LangGraph and Google Generative AI that automates the research and summarization workflow.
+
+## Features
+
+- **Research Node**: Takes a topic and generates comprehensive research using Google's Gemini 2.5 Flash model
+- **Summary Node**: Summarizes the research findings into concise, actionable insights
+- **Workflow Automation**: Sequential workflow that chains research and summarization steps
+
+## Installation
+
+1. Clone the repository
+2. Install dependencies:
+```bash
+npm install
+
+
+Setup Environment Variable in .env file
+GOOGLE_API_KEY=your_api_key_here
+
+To research a different topic, modify the
+topic in main.js
+
+const result = await app.invoke({
+    topic: "Your Topic Here"
+})
